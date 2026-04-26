@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=PremiumMember
+comment1.params=id\ name\ location\ phone\ email\ gender\ dob\ membershipStartDate\ trainerName\ discountAmount
+comment1.target=PremiumMember(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.util.Date,\ java.util.Date,\ java.lang.String,\ double)
+comment2.params=
+comment2.target=java.lang.String\ getTrainerName()
+comment3.params=
+comment3.target=double\ getDiscountAmount()
+comment4.params=
+comment4.target=java.lang.String\ getMemberType()
+comment5.params=
+comment5.target=java.lang.String\ toString()
+numComments=6
